@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ahmed Raza - Frontend Developer Portfolio showcasing projects, skills, services, and certifications."
+    />
+    <meta
+      name="keywords"
+      content="Frontend Developer, Ahmed Raza, HTML CSS JavaScript Next.js Portfolio"
+    />
+    <title>Ahmed Raza - Frontend Developer</title>
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+
+    <link rel="Icon" href="Assets/img/Croped Logo.png" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader-container" id="loader">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <nav>
+      <div class="container nav-content">
+        <a href="#" class="logo">Ahmed<span>Raza</span></a>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="theme-toggle" class="theme-toggle-btn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </div>
+      <ul class="mobile-menu" id="mobile-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section">
+        <div class="container hero-content">
+          <div class="hero-image">
+            <img
+              src="Assets/img/My AI Generated Picture.png"
+              alt="Ahmed Raza"
+            />
+          </div>
+          <h1 class="hero-title">Hello, I'm <span>Ahmed Raza</span></h1>
+          <p class="hero-subtitle">
+            <span id="animated-text"></span>
+            <span class="cursor"> </span>
+          </p>
+          <div class="hero-buttons">
+            <a href="https://wa.me/923130221118" class="btn btn-primary"
+              >Hire Me</a
+            >
+            <a
+              href="Assets/Ahmed Raza CV  without Photo (250423).pdf"
+              target="_blank"
+              download
+              class="btn btn-secondary"
+              >Download CV</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="container about-grid">
+          <div class="about-content">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <p>
+              I'm Ahmed Raza, a passionate Frontend Developer skilled in HTML,
+              CSS, JavaScript, and Next.js. I create modern, responsive, and
+              user-friendly websites with clean and efficient design.
+            </p>
+            <p>
+              Currently exploring AI and Web 3.0 technologies, my goal is to
+              deliver cost-effective digital solutions that help businesses and
+              individuals grow.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <p>3+</p>
+                <p>Years of Experience</p>
+              </div>
+              <div class="stat-item">
+                <p>10+</p>
+                <p>Projects Completed</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="Assets/img/My Image 2.png"
+              alt="Ahmed Raza"
+              style="
+                width: 80%;
+                border-radius: 10px;
+                box-shadow: 0 5px 15px var(--shadow-color);
+              "
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="services-section">
+        <div class="container">
+          <h2 class="section-title">My <span>Services</span></h2>
+          <div class="services-grid">
+            <div class="service-card">
+              <h3>Web Development</h3>
+              <p>
+                Building modern, responsive, and user-friendly websites using
+                HTML, CSS, JavaScript, and Next.js.
+              </p>
+            </div>
+            <div class="service-card">
+              <h3>Frontend Design</h3>
+              <p>
+                Crafting clean, attractive, and pixel-perfect UI designs with
+                custom CSS.
+              </p>
+            </div>
+            <div class="service-card">
+              <h3>E-Commerce Solutions</h3>
+              <p>
+                Creating fully functional e-commerce websites with product
+                pages, carts, and checkout systems.
+              </p>
+            </div>
+            <div class="service-card">
+              <h3>AI & Chatbot Integration</h3>
+              <p>
+                Developing intelligent chatbots and integrating AI solutions to
+                enhance user experience and automation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects-section">
+        <div class="container">
+          <h2 class="section-title">My <span>Projects</span></h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <img src="Assets/img/RNF.png" alt="RNF" />
+              <div class="project-info">
+                <h3>Raza Natural Food</h3>
+                <p>E-Commerce Website</p>
+                <a
+                  href="https://razanaturalfood.netlify.app/"
+                  target="_blank"
+                  >View Project →</a
+                >
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="Assets/img/Cakey.png" alt="Cakey.pk" />
+              <div class="project-info">
+                <h3>Cakey.PK</h3>
+                <p>E-Commmerce Store</p>
+                <a href="https://cakeypk.netlify.app/" target="_blank"
+                  >View Project →</a
+                >
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="Assets/img/ai-agent.jpg" alt="AI Agent Dashboard" />
+              <div class="project-info">
+                <h3>Translator AI Agent</h3>
+                <p>AI Development</p>
+                <a
+                  href="https://translator-ai-agent.streamlit.app/"
+                  target="_blank"
+                  >View Project →</a
+                >
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="Assets/img/daraz.jpeg" alt="Daraz-Website" />
+              <div class="project-info">
+                <h3>Daraz Website Clone</h3>
+                <p>E-Commerce Development</p>
+                <a
+                  href="https://mini-hackathon-daraz-clone.vercel.app/"
+                  target="_blank"
+                  >View Project →</a
+                >
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="Assets/img/infonest.png" alt="Info Nest" />
+              <div class="project-info">
+                <h3>Info Nest - Nest of Knowledge</h3>
+                <p>Blogs Development</p>
+                <a href="https://infonest-blogs.vercel.app/" target="_blank"
+                  >View Project →</a
+                >
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="Assets/img/portfolio.png" alt="Portfolio" />
+              <div class="project-info">
+                <h3>Basic Personal Portfolio</h3>
+                <p>Portfolio Development</p>
+                <a
+                  href="https://razaahmedportfolio.netlify.app/"
+                  target="_blank"
+                  >View Project →</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="experience-section">
+        <div class="container">
+          <h2 class="section-title">Work <span>Experience</span></h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">2025</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Frontend Developer</h3>
+                <p>Fiverr</p>
+              </div>
+            </div>
+            <div class="timeline-item right">
+              <div class="timeline-date">2024</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Gen. AI and Chatbot Developer</h3>
+                <p>Fiverr</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2017</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Asst. Shariah Advisor</h3>
+                <p>Darul Madinah International School System</p>
+              </div>
+            </div>
+            <div class="timeline-item right">
+              <div class="timeline-date">2015</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Scholar Course Teacher</h3>
+                <p>Private Tutor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section id="certifications" class="certifications-section">
+        <div class="container">
+          <h2 class="section-title">My <span>Certifications</span></h2>
+          <div class="certifications-grid">
+            <div class="cert-card">
+              <h3>Gen. AI and Chatbot Developer</h3>
+              <p>January 2025</p>
+            </div>
+            <div class="cert-card">
+              <h3>Frontend Developer</h3>
+              <p>August 2025</p>
+            </div>
+            <div class="cert-card">
+              <h3>Next JS Developer</h3>
+              <p>September 2024</p>
+            </div>
+            <div class="cert-card">
+              <h3>Microsoft Office Specialist</h3>
+              <p>March 2018</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <h2 class="section-title">Get In <span>Touch</span></h2>
+          <div class="contact-grid">
+            <div class="contact-info-card">
+              <div class="contact-info-item">
+                <span>📞</span>
+                <div>
+                  <h3>Phone</h3>
+                  <p>+92 313 0221118</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <span>✉️</span>
+                <div>
+                  <h3>Email</h3>
+                  <p>hafizahmedraza12345@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <span>📍</span>
+                <div>
+                  <h3>Address</h3>
+                  <p>North Karachi, Power House Chowrangi, Karachi, Pakistan</p>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form-card">
+              <form action="#" class="contact-form">
+                <input type="text" placeholder="Your Name" />
+                <input type="email" placeholder="Your Email" />
+                <textarea placeholder="Your Message" rows="5"></textarea>
+                <button type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Ahmed Raza. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- WhatsApp button -->
+    <a
+      href="https://wa.me/923130221118"
+      target="_blank"
+      class="whatsapp-btn"
+      id="whatsapp-btn"
+      title="Contact on WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
